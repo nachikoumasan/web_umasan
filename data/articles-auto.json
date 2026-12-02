@@ -1,11 +1,29 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-03",
   "genres": [
     "ARG",
     "没入型アート・イベント",
     "謎解き"
   ],
   "experiences": [
+    {
+      "genre": "没入型アート・イベント",
+      "title": "ララフェルの目線でチョコボに乗ってみた｜FF14 チョコボレースVR",
+      "rawTitle": "【体験レポ】ララフェルの目線でチョコボに乗ってみた｜FF14 チョコボレースVR",
+      "url": "https://note.com/nachiko0215/n/nd6025d58748f",
+      "image": "https://assets.st-note.com/production/uploads/images/343428654/rectangle_large_type_2_2d27ce40560f2a7431022f7180c7652b.png?width=800",
+      "publishedAt": "2026-12-01",
+      "summary": "「隣のチョコボ、でかっ」"
+    },
+    {
+      "genre": "ARG",
+      "title": "空港とWebを行き来して、持ち主を探す｜遺されたスーツケース～謎の持ち主～",
+      "rawTitle": "【謎解きレポ】空港とWebを行き来して、持ち主を探す｜遺されたスーツケース～謎の持ち主～【ネタバレなし】",
+      "url": "https://note.com/nachiko0215/n/n69114620ac62",
+      "image": "https://assets.st-note.com/production/uploads/images/343380908/rectangle_large_type_2_ecb8b0eee52e2cdeb0a7d1c2fb4f7cc7.png?width=800",
+      "publishedAt": "2026-12-01",
+      "summary": "神戸空港に置かれた一つのスーツケース。"
+    },
     {
       "genre": "謎解き",
       "title": "明治の新聞記者になって、村を歩き事件を追う｜江戸川乱歩と不可解な残像〜暁と影〜",
@@ -214,15 +232,6 @@
       "summary": "街中に新撰組の沖田さんが歩いている瞬間から、異世界への扉が開きました。"
     },
     {
-      "genre": "没入型アート・イベント",
-      "title": "自分の足で歩き回れる異世界から始まる発見｜イマーシブジャーニー『印象派画家と過ごす夜』",
-      "rawTitle": "【VR体験レポ】自分の足で歩き回れる異世界から始まる発見｜イマーシブジャーニー『印象派画家と過ごす夜』【横浜】",
-      "url": "https://note.com/nachiko0215/n/n79a107385962",
-      "image": "https://assets.st-note.com/production/uploads/images/252297925/rectangle_large_type_2_49400b4d087e78ad094fbd7262afa4b8.png?width=800",
-      "publishedAt": "2026-03-27",
-      "summary": "横浜で体験できる歩き回れるVR体験「イマーシブジャーニー『印象派画家と過ごす夜』」で、印象派画家たちの世界に足を踏み入れる1時間の没入体験…"
-    },
-    {
       "genre": "謎解き",
       "title": "爆弾を外して生き残れ！今際の国のアリス｜イマーシブ・フォート東京",
       "rawTitle": "【体験レポ】爆弾を外して生き残れ！今際の国のアリス｜イマーシブ・フォート東京【お台場】",
@@ -266,15 +275,6 @@
       "image": "https://assets.st-note.com/production/uploads/images/208438113/rectangle_large_type_2_a671c1e6e40c07271418b9e5401f133a.png?width=800",
       "publishedAt": "2025-08-11",
       "summary": "その缶を開けた瞬間、"
-    },
-    {
-      "genre": "ARG",
-      "title": "この財布、本当に“存在していた人のもの”かもしれない｜第四境界『人の財布』",
-      "rawTitle": "【ARG体験レポ】この財布、本当に“存在していた人のもの”かもしれない｜第四境界『人の財布』",
-      "url": "https://note.com/nachiko0215/n/nb3cc49a9a597",
-      "image": "https://assets.st-note.com/production/uploads/images/208436364/rectangle_large_type_2_135b3f68b8866525490e363cf267e1fa.png?width=800",
-      "publishedAt": "2025-07-25",
-      "summary": "その財布を開いた瞬間、自分は触れてはいけないものに触れてしまったのかもしれない、と思いました。"
     }
   ],
   "works": [
