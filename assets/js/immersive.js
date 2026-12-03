@@ -74,11 +74,8 @@ async function saveImage(){
  const url=URL.createObjectURL(shareImage);const link=document.createElement('a');link.href=url;link.download=shareImage.name;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
  status.textContent='画像のダウンロードを開始しました。';
 }
-async function share(){
+function share(){
  const r=results[selected], text=`わたしのイマーシブ体験診断は「${r.name}」！ ${r.genre}へ出かけよう ✦\n#旅するうまさんのイマーシブ体験診断`;
- if(shareImage && navigator.share && navigator.canShare && navigator.canShare({files:[shareImage]})){
-  try{await navigator.share({text, url:INTRO_ARTICLE_URL, files:[shareImage]});return}catch(e){if(e.name==='AbortError')return}
- }
  const url=new URL('https://twitter.com/intent/tweet');url.searchParams.set('text',text);url.searchParams.set('url',INTRO_ARTICLE_URL);window.open(url,'_blank','noopener,noreferrer');
  document.getElementById('save-status').textContent='画像を添付する場合は、先に画像を保存してXで選んでください。';
 }

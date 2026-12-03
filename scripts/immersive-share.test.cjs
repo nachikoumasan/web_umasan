@@ -1,0 +1,16 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const source = fs.readFileSync('assets/js/immersive.js', 'utf8');
+const code = source.slice(source.indexOf('function share()'),source.indexOf('// 既存の体験記データ'));
+let opened;
+const status={textContent:''};
+const context={results:[{name:'寄り道の羅針盤',genre:'アートの中を自由にさまよう'}],selected:0,INTRO_ARTICLE_URL:'https://note.com/nachiko0215/n/n007b2aceebb6',URL,window:{open:url=>{opened=url}},document:{getElementById:()=>status}};
+vm.runInNewContext(code + '\nshare();',context);
+const url=new URL(opened);
+assert.equal(url.origin,'https://twitter.com');
+assert.match(url.searchParams.get('text'),/寄り道の羅針盤/);
+assert.match(url.searchParams.get('text'),/#旅するうまさんのイマーシブ体験診断/);
+assert.equal(url.searchParams.get('url'),context.INTRO_ARTICLE_URL);
+assert.match(status.textContent,/画像を添付/);
+console.log('PASS: result, hashtag and note link in X compose URL');

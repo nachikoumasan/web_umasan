@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
 const source = fs.readFileSync('assets/js/immersive.js','utf8');
-const code = source.slice(source.indexOf('async function saveImage()'),source.indexOf('async function share()'));
+const code = source.slice(source.indexOf('async function saveImage()'),source.indexOf('function share()'));
 async function run(navigator, file = {name:'umasan-vr.png'}) {
   const status = {textContent:''}, downloads = [], shares = [];
   const context = {shareImage:file,navigator:{...navigator},document:{getElementById:()=>status,body:{append(){}},createElement:()=>({click(){downloads.push(this.href)},remove(){}})},URL:{createObjectURL:()=> 'blob:original',revokeObjectURL(){}},setTimeout(){}};
