@@ -119,9 +119,9 @@ window.UMASAN_CONTENT = {
                   },
                   {
                       "title":  "うまさんからの挑戦状",
-                      "cta":  "冒険をはじめる",
+                      "cta":  "終了のお知らせを見る",
                       "url":  "contents/uma_quest.html",
-                      "status":  "開催中",
+                      "status":  "終了",
                       "statusNote":  "10/1〜11/30",
                       "type":  "DAILY QUEST",
                       "description":  "いつもの一日に、うまさんから小さなお題。",
@@ -135,7 +135,6 @@ window.UMASAN_CONTENT = {
 };
 
 window.UMASAN_CONTENT.news = [
-  {"date":"2026-10-01","category":"作品","title":"「うまさんからの挑戦状」公開","url":"contents/uma_quest.html","external":false},
   {"date":"2026-08-31","category":"作品","title":"Web探索型ARG「Echo Again」公開","url":"https://note.com/nachiko0215/n/n7160168d5528","external":true}
 ];
 
@@ -164,3 +163,4 @@ window.UMASAN_CONTENT.history = [
   {"year":"2016","category":"グッズ","title":"LINEスタンプ「うまさん」を発売","period":null,"venue":null,"url":"https://x.com/nachiko0215/status/798889975223750657"},
   {"year":"2016","category":"グッズ","title":"LINEスタンプ「フレミング左手の法則」を発売","period":null,"venue":null,"url":"https://x.com/nachiko0215/status/792183155688038400"}
 ];
+

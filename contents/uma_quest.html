@@ -31,22 +31,24 @@
 <link rel="stylesheet" href="../assets/css/uma-quest.css">
 <link rel="stylesheet" href="../assets/css/uma-quest-journey.css">
 <link rel="stylesheet" href="../assets/css/uma-quest-game.css">
-<script src="../assets/js/uma-quest-config.js" defer></script>
-<script src="../assets/js/uma-quest-preflight.js" defer></script>
-<script src="../assets/js/uma-quest-calendar.js" defer></script>
-<script src="../assets/js/uma-quest-core.js" defer></script>
-<script src="../assets/js/uma-quest-export.js" defer></script>
-<script src="../assets/js/uma-quest-journey.js" defer></script>
-<script src="../assets/js/uma-quest-game.js" defer></script>
-<script src="../assets/js/uma-quest.js" defer></script>
 <link rel="stylesheet" href="../assets/css/uma-quest-fit.css">
+<style>
+.closed-page { min-height: 100svh; padding: 28px 18px; display: flex; align-items: center; justify-content: center; background: #e7d4ad url('../media/quest/journey-door-v1.jpg') center / cover; }
+.closed-card { width: min(100%, 480px); padding: 32px 24px; text-align: center; color: #56391f; background: #fff3dc url('../media/quest/letter-paper-v1.jpg') center / 100% 100%; border-radius: 8px; box-shadow: 0 6px 18px #26100370; line-height: 1.9; }
+.closed-card h1 { font-size: clamp(22px, 6vw, 30px); line-height: 1.5; }
+.closed-card p { margin: 18px 0; }
+.closed-card a { display: inline-block; padding: 10px 20px; color: #56391f; font-weight: bold; }
+</style>
 </head>
 <body>
-<a class="skip-link" href="#adventure">冒険メニューへ</a>
-<main id="adventure"><section id="today"></section></main>
-<form class="profile-name" id="name-form"><label for="player-name">冒険者の名前</label><input id="player-name" maxlength="16" autocomplete="off" required><button id="save-name" type="submit">保存</button></form>
-<div id="storage-error" class="error-panel" role="alert" hidden><p id="storage-error-text"></p><button id="retry-storage">再読み込み</button></div>
-<label class="title-picker">表示する称号<select id="title-select"></select></label><div id="trophies"></div>
-<p id="notice" class="toast" role="status" aria-live="polite"></p>
+<main class="closed-page" id="adventure">
+  <section class="closed-card" aria-labelledby="closed-title">
+    <h1 id="closed-title">うまさんからの挑戦状</h1>
+    <p>このイベントは終了しました。</p>
+    <p>開催期間：2026年10月1日〜11月30日<br>ご参加ありがとうございました！</p>
+    <a href="../">旅するうまさんのホームへ</a>
+  </section>
+</main>
 </body>
 </html>
+

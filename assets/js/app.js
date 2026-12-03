@@ -97,13 +97,10 @@ document.addEventListener('keydown', event => { if (event.key === 'Escape' && to
 function renderNews() {
   const newsList = document.querySelector('#news-list');
   if (!newsList) return;
-  // 手動告知の枠を確保し、残りを最新記事で補う。
-  const manualNews = (content.news || []).filter(item => item.category !== '記事').slice(0, 3);
-  const articleNews = [...experiences]
-    .sort((a, b) => String(b.publishedAt || '').localeCompare(String(a.publishedAt || '')))
-    .slice(0, Math.max(0, 3 - manualNews.length))
+  const manualNews = (content.news || []).filter(item => item.category !== '記事');
+  const articleNews = experiences
     .map(item => ({date: item.publishedAt, category: '記事', title: '体験レポ公開｜' + item.title, url: item.url, external: true}));
-  const items = [...manualNews, ...articleNews].sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+  const items = [...manualNews, ...articleNews].sort((a, b) => String(b.date || '').localeCompare(String(a.date || ''))).slice(0, 3);
   newsList.innerHTML = items.map(item => {
     const date = item.date ? `<time datetime="${item.date}">${item.date.replaceAll('-', '.')}</time>` : '<span class="news-date-blank">公開中</span>';
     const link = item.url ? ` href="${escapeHTML(item.url)}"${item.external ? ' ' + external : ''}` : '';
@@ -361,3 +358,4 @@ wallpaperDialog.addEventListener('click', event => {
   if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) wallpaperDialog.close();
 });
 wallpaperDialog.addEventListener('close', () => wallpaperOpener.focus({preventScroll:true}));
+
