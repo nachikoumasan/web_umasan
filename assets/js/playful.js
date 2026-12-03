@@ -17,6 +17,7 @@
     star: 'media/icon-star-color.png',
     key: 'media/icon-key-color.png',
     art: 'media/icon-art-color.png',
+    compass: 'media/icon-compass-storybook.webp',
     book: 'media/icon-book-color.png',
     clock: 'media/icon-clock-color.png',
     phone: 'media/icon-phone-color.png',
@@ -111,10 +112,16 @@
   }
   adventure.el.querySelector('.adventure-again').addEventListener('click', chooseAdventure);
   const pick = document.createElement('div'); pick.className = 'note-invite';
-  pick.innerHTML = '<img src="media/playful-guide.webp" alt="" width="150" height="150" loading="lazy"><div class="invite-copy"><p class="invite-eyebrow">どれを読むか迷ったら</p><h3 id="invite-title">うまさんにおまかせ。</h3><p class="invite-description">体験レポートの中から、うまさんが1件選びます。<br>まだ知らなかった体験との出会いを、楽しんでみませんか。</p></div>';
+  pick.innerHTML = '<img src="media/playful-guide.webp" alt="" width="150" height="150" loading="lazy"><div class="invite-copy"><p class="invite-eyebrow">次の冒険に迷ったら</p><h3 id="invite-title">うまさんにおまかせ。</h3><p class="invite-description">体験レポートをランダムに選んだり、<br>今の気分に合うイマーシブ体験を探したり。</p></div><div class="invite-actions"></div>';
   $('.travel-note').setAttribute('aria-labelledby', 'invite-title');
   $('.travel-note').append(pick);
-  addTryButton(pick, '次の冒険を選んでもらう', 'book', b => { chooseAdventure(); adventure.open(b); });
+  const inviteActions = pick.querySelector('.invite-actions');
+  addTryButton(inviteActions, 'ランダム', 'compass', b => { chooseAdventure(); adventure.open(b); });
+  const immersiveLink = document.createElement('a');
+  immersiveLink.className = 'try-link';
+  immersiveLink.href = 'contents/immersive.html';
+  immersiveLink.innerHTML = `${icon('art')}<span>イマーシブ体験診断</span>`;
+  inviteActions.append(immersiveLink);
 
   // One shared sheet: fixed heading/actions, only the content scrolls.
   function sheet(el, title, close, content, actions) {

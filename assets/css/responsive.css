@@ -250,3 +250,8 @@
 .archive-layout .travel-note{background:#f7eddb url('../../media/invite-journey.webp') center/cover no-repeat;border-left-width:1px;overflow:hidden}
 .travel-note .invite-copy{text-shadow:0 1px 3px #fffdf5,0 0 12px #fffdf5}
 @media(max-width:600px){.archive-layout .travel-note{background-position:left top;background-size:auto 100%}.travel-note .invite-copy{padding:10px;border-radius:12px;background:#fffaf0de}}
+.travel-note .invite-actions{display:grid;gap:8px}
+.travel-note .note-invite .invite-actions .try-link{width:100%;justify-self:stretch}
+.travel-note .note-invite .invite-actions .action-icon{width:28px;height:28px;object-fit:contain;flex-shrink:0}
+@media(max-width:1100px){.travel-note .invite-actions{grid-column:2;justify-self:start}}
+@media(max-width:600px){.travel-note .invite-actions{grid-column:1;justify-self:stretch}}
