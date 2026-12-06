@@ -1,11 +1,29 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "genres": [
     "ARG",
     "没入型アート・イベント",
     "謎解き"
   ],
   "experiences": [
+    {
+      "genre": "没入型アート・イベント",
+      "title": "クラゲの足跡を残して、空に浮く街へ｜MIRACLE WORLD（大阪）",
+      "rawTitle": "【体験レポ】クラゲの足跡を残して、空に浮く街へ｜MIRACLE WORLD（大阪）",
+      "url": "https://note.com/nachiko0215/n/n08525b8f7c60",
+      "image": "https://assets.st-note.com/production/uploads/images/342931897/rectangle_large_type_2_774323ae6d99cfd7393eefcb04b917c4.png?width=800",
+      "publishedAt": "2026-12-05",
+      "summary": "海のような床で立ち止まると、足元にクラゲが集まってきます。"
+    },
+    {
+      "genre": "没入型アート・イベント",
+      "title": "光のクジラを見上げ、名画の中を歩く｜アルテミュージアムナゴヤ",
+      "rawTitle": "【体験レポ】光のクジラを見上げ、名画の中を歩く｜アルテミュージアムナゴヤ",
+      "url": "https://note.com/nachiko0215/n/n0c085f827268",
+      "image": "https://assets.st-note.com/production/uploads/images/342965557/rectangle_large_type_2_c49e7e9f8cc792acef7d194b86afe219.png?width=800",
+      "publishedAt": "2026-12-05",
+      "summary": "足元に光が集まり、見上げた壁では、大きなクジラが水しぶきを上げる。"
+    },
     {
       "genre": "没入型アート・イベント",
       "title": "ララフェルの目線でチョコボに乗ってみた｜FF14 チョコボレースVR",
@@ -214,24 +232,6 @@
       "summary": "愛知県大須にある「謎解き生活 WAKASA&CO.BOOKS」で周遊型謎解きを体験してきました。"
     },
     {
-      "genre": "没入型アート・イベント",
-      "title": "仮面をつけた瞬間から始まる異世界茶会｜花宵の大茶会｜北野天満宮",
-      "rawTitle": "【体験レポ】仮面をつけた瞬間から始まる異世界茶会｜花宵の大茶会｜北野天満宮【京都】",
-      "url": "https://note.com/nachiko0215/n/n72a47a53976e",
-      "image": "https://assets.st-note.com/production/uploads/images/263206145/rectangle_large_type_2_b6dfe44468c5ff362dab4ddc43cae819.png?width=800",
-      "publishedAt": "2026-04-18",
-      "summary": "受付で仮面を手渡された瞬間、すでに日常の外側にいました。"
-    },
-    {
-      "genre": "没入型アート・イベント",
-      "title": "360°花嫁道中で江戸の街に入り込む半日体験｜太秦映画村",
-      "rawTitle": "【体験レポ】360°花嫁道中で江戸の街に入り込む半日体験｜太秦映画村【京都】",
-      "url": "https://note.com/nachiko0215/n/n0a422a7343e6",
-      "image": "https://assets.st-note.com/production/uploads/images/262968935/rectangle_large_type_2_2fc5ec4df82cdf1a4df6b03ee5de90c5.png?width=800",
-      "publishedAt": "2026-03-29",
-      "summary": "街中に新撰組の沖田さんが歩いている瞬間から、異世界への扉が開きました。"
-    },
-    {
       "genre": "謎解き",
       "title": "爆弾を外して生き残れ！今際の国のアリス｜イマーシブ・フォート東京",
       "rawTitle": "【体験レポ】爆弾を外して生き残れ！今際の国のアリス｜イマーシブ・フォート東京【お台場】",
@@ -278,6 +278,15 @@
     }
   ],
   "works": [
+    {
+      "genre": "作品",
+      "title": "次の休み、どの世界に入る？｜イマーシブ体験診断",
+      "rawTitle": "【Web診断制作】次の休み、どの世界に入る？｜イマーシブ体験診断",
+      "url": "https://note.com/nachiko0215/n/n007b2aceebb6",
+      "image": "https://assets.st-note.com/production/uploads/images/343927611/rectangle_large_type_2_4b929a35c0500337a875495277b5db3a.png?width=800",
+      "publishedAt": "2026-12-05",
+      "summary": "次の休み、どれをやってみたいですか？"
+    },
     {
       "genre": "作品",
       "title": "毎晩、同じ歌が聞こえる｜Echo Again",
