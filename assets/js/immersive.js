@@ -75,7 +75,7 @@ async function saveImage(){
  status.textContent='画像のダウンロードを開始しました。';
 }
 function share(){
- const r=results[selected], text=`わたしのイマーシブ体験診断は「${r.name}」！ ${r.genre}へ出かけよう ✦\n#旅するうまさんのイマーシブ体験診断`;
+ const r=results[selected], text=`わたしのイマーシブ体験診断は「${r.name}」！ ${r.genre}へ出かけよう ✦\n#旅するうまさん #イマーシブ体験診断`;
  const url=new URL('https://twitter.com/intent/tweet');url.searchParams.set('text',text);url.searchParams.set('url',INTRO_ARTICLE_URL);window.open(url,'_blank','noopener,noreferrer');
  document.getElementById('save-status').textContent='画像を添付する場合は、先に画像を保存してXで選んでください。';
 }

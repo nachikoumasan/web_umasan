@@ -10,7 +10,7 @@ vm.runInNewContext(code + '\nshare();',context);
 const url=new URL(opened);
 assert.equal(url.origin,'https://twitter.com');
 assert.match(url.searchParams.get('text'),/寄り道の羅針盤/);
-assert.match(url.searchParams.get('text'),/#旅するうまさんのイマーシブ体験診断/);
+assert.match(url.searchParams.get('text'),/#旅するうまさん #イマーシブ体験診断/);
 assert.equal(url.searchParams.get('url'),context.INTRO_ARTICLE_URL);
 assert.match(status.textContent,/画像を添付/);
 console.log('PASS: result, hashtag and note link in X compose URL');
