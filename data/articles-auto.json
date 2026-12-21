@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "genres": [
     "ARG",
     "没入型アート・イベント",
@@ -278,6 +278,15 @@
     }
   ],
   "works": [
+    {
+      "genre": "作品",
+      "title": "日常にひそむ物語を作りたくて。『ECHO AGAIN』",
+      "rawTitle": "【ARG制作後記】日常にひそむ物語を作りたくて。『ECHO AGAIN』",
+      "url": "https://note.com/nachiko0215/n/ne795d0d61b55",
+      "image": "https://assets.st-note.com/production/uploads/images/352909145/rectangle_large_type_2_994db736b22210b2e490c91b7f7de87d.png?width=800",
+      "publishedAt": "2026-12-20",
+      "summary": "ある夜、友人から届いた連絡。"
+    },
     {
       "genre": "作品",
       "title": "次の休み、どの世界に入る？｜イマーシブ体験診断",
