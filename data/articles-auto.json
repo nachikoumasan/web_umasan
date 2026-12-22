@@ -1,11 +1,20 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "genres": [
     "ARG",
     "没入型アート・イベント",
     "謎解き"
   ],
   "experiences": [
+    {
+      "genre": "ARG",
+      "title": "電話を一つずつ聞いて、物語の世界に関わる｜ひとのでんわ展（名古屋）",
+      "rawTitle": "【ARG体験レポ】電話を一つずつ聞いて、物語の世界に関わる｜ひとのでんわ展（名古屋）【ネタバレなし】",
+      "url": "https://note.com/nachiko0215/n/n000ef136b996",
+      "image": "https://assets.st-note.com/production/uploads/images/353457594/rectangle_large_type_2_260d897b35dc3f5379b02c53b1ce6523.png?width=800",
+      "publishedAt": "2026-12-21",
+      "summary": "黒電話やガラケーなど、さまざまな時代の電話機に残された通話を一つずつ聞いていく。"
+    },
     {
       "genre": "没入型アート・イベント",
       "title": "クラゲの足跡を残して、空に浮く街へ｜MIRACLE WORLD（大阪）",
@@ -266,15 +275,6 @@
       "image": "https://assets.st-note.com/production/uploads/images/246481851/rectangle_large_type_2_1218f5d8b7261d8404170c0f6cb2ffc6.png?width=800",
       "publishedAt": "2026-01-26",
       "summary": "満月と新月の夜だけ開く、不思議な店がある。"
-    },
-    {
-      "genre": "ARG",
-      "title": "缶ビールの中に“家族の秘密”があった｜第四境界 『READY TO STORY Family ties』",
-      "rawTitle": "【ARG体験レポ】缶ビールの中に“家族の秘密”があった｜第四境界 『READY TO STORY Family ties』",
-      "url": "https://note.com/nachiko0215/n/na1a91b87a61a",
-      "image": "https://assets.st-note.com/production/uploads/images/208438113/rectangle_large_type_2_a671c1e6e40c07271418b9e5401f133a.png?width=800",
-      "publishedAt": "2025-08-11",
-      "summary": "その缶を開けた瞬間、"
     }
   ],
   "works": [
