@@ -1,11 +1,20 @@
 {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "genres": [
     "ARG",
     "没入型アート・イベント",
     "謎解き"
   ],
   "experiences": [
+    {
+      "genre": "没入型アート・イベント",
+      "title": "美術館で寝転んで、光と音の四季を見上げる｜ENLIGHTENMENT JAPAN（大阪）",
+      "rawTitle": "【体験レポ】美術館で寝転んで、光と音の四季を見上げる｜ENLIGHTENMENT JAPAN（大阪）",
+      "url": "https://note.com/nachiko0215/n/ndb8b1aa78bfa",
+      "image": "https://assets.st-note.com/production/uploads/images/342945408/rectangle_large_type_2_0a7516184150537fa0ff1013d500bd37.png?width=800",
+      "publishedAt": "2026-12-26",
+      "summary": "美術館の床に置かれたクッションに寝転ぶと、高い天井に青いオーロラが広がり、その中を大きな鳥が飛んでいきます。"
+    },
     {
       "genre": "ARG",
       "title": "電話を一つずつ聞いて、物語の世界に関わる｜ひとのでんわ展（名古屋）",
@@ -203,15 +212,6 @@
       "image": "https://assets.st-note.com/production/uploads/images/278022345/rectangle_large_type_2_03800d2de2edc75ed89a47354f7f058d.png?width=800",
       "publishedAt": "2026-05-21",
       "summary": "周遊謎解きに興味があるけど、どれを選べばいいかわからない。"
-    },
-    {
-      "genre": "没入型アート・イベント",
-      "title": "「どこに行けばいい？」初めての人向けに4施設の違いまとめ",
-      "rawTitle": "【チームラボまとめ】「どこに行けばいい？」初めての人向けに4施設の違いまとめ",
-      "url": "https://note.com/nachiko0215/n/n839879612f1c",
-      "image": "https://assets.st-note.com/production/uploads/images/276999608/rectangle_large_type_2_d782e60265bd56eb057c1fd472f03fc1.png?width=800",
-      "publishedAt": "2026-05-17",
-      "summary": "チームラボに行ってみたい。"
     },
     {
       "genre": "ARG",
